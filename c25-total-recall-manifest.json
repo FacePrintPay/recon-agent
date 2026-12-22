@@ -1,0 +1,14 @@
+{
+  "repo": "FacePrintPay/recon-agent",
+  "stack": [
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "[How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)",
+  "file_count": 15,
+  "gh_pages_url": "https://faceprintpay.github.io/recon-agent/",
+  "total_recall_matches": [],
+  "synced_at": "2026-12-21T21:25:17.085347"
+}
